@@ -1,0 +1,1 @@
+{"description":"Deterministic paper-trading bot for make.fun BTC Ledger bounty: trades ETH, SOL, RAY against BTC on 15-minute candles","license":"MIT","main":"main.ts","name":"btc-ledger","type":"module","version":"1.0.0"}
